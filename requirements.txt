@@ -1,0 +1,5 @@
+# Core application uses the Python Standard Library.
+# Uncomment the below dependencies when implementing the Vector DB and Agentic triggers:
+# langchain
+# chromadb
+# numpy
